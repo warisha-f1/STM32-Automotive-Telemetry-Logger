@@ -1,0 +1,33 @@
+# STM32 build directories
+Debug/
+Release/
+build/
+
+# Compiled firmware and object files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+
+# IDE workspace and local debugger settings
+.metadata/
+*.launch
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Sensitive configuration
+.env
+.env.*
+.settings/
